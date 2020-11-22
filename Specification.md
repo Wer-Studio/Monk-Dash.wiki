@@ -1,3 +1,4 @@
+TODO: this page is deprecated, as will be replaced by the game design briefing page
 # Concept
 The aim of _Monk Dash_ is to produce a fun, addictive, high skill, competitive pvp fighting game. 
 It uses simple and deep mechanics. Which uses decluttered pixel/cartoon art.
