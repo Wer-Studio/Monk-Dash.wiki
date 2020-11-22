@@ -1,11 +1,11 @@
 ### **[[Home]]**
 
-### :joystick: Concept design
+### 📃 Concept design
 - [[Briefing]]
 - [[Controls and abilities]]
 - [[Character actions]]
 - [[Game stages]]
 
-### Implementation
+### 📐 Implementation
 - [[Component Design]]
 - [[Component Functions]]
