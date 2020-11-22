@@ -2,8 +2,7 @@
 
 ### 📃 Concept design
 - [[Briefing]]
-- [[Controls and abilities]]
-- [[Character actions]]
+- [[Mechanics]]
 - [[Game stages]]
 - [[Graphics]]
 
