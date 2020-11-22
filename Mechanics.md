@@ -5,10 +5,13 @@ The playable character.
 - Width
 - Height
 - Weight
+- Max Health
 #### States
-- Grounded / Airbone.
-- Offensive / Defensive.
-- Stable / Knocked.
-- Straight / Diving.
-#### Variables
+- Grounded / Sliding / Airbone
+- Offensive / Defensive
+- Stable / Knocked
+- Straight / Diving
+#### Attributes
 - Health
+
+## Surface
