@@ -5,6 +5,7 @@
 - [[Controls and abilities]]
 - [[Character actions]]
 - [[Game stages]]
+- [[Graphics]]
 
 ### 📐 Implementation
 - [[Component Design]]
