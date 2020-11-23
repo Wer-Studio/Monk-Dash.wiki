@@ -1,6 +1,8 @@
 # The player machine state
 The game mechanics centers arround a complex machine state of the playable character. The machine state has an input corresponding to the player controlls, a state corresponding to design game states and physics state, and an output corresponding to physics impulses and movements.
 
+## Machine Variables
+
 ### Input variables
 #### Player Input
 - Horizontal Axis: [-1, 1]
@@ -38,3 +40,7 @@ The game mechanics centers arround a complex machine state of the playable chara
 - Monk torque applied
 - Polearm linear force applied
 - Polearm rotation force applied
+
+
+## State machine table
+TODO: good luck with that
