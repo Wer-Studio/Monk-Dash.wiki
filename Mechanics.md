@@ -36,7 +36,7 @@ The game mechanics centers arround a complex machine state of the playable chara
 - Polearm Torque: {(a)}
 
 ### Output variables
-- Monk force applied
+- Monk linear force applied
 - Monk torque applied
 - Polearm linear force applied
 - Polearm rotation force applied
