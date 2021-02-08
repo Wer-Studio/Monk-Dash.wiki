@@ -19,8 +19,8 @@ Body:
         * Foot.
 
 #### Key frames.
-* [HM] 8 frames (the character isn't symmetric from the camera POV). 2 frames running 2 frames walking for each front foot (2) = 8.
+* [HM] 4 frames (the character isn't symmetric from the camera POV). 2 frames running + 2 frames walking = 4.
 * [ID] 2 frames (or 1 frame and extrapolate).
-* [CR] 5 frames. 2 frames to crouch for each front foot + 1 frame crouch idle = 5.
+* [CR] 3 frames. 2 frames to crouch + 1 frame crouch idle = 3.
 * [JI] 1 frame. 
 * [FA] 1.
